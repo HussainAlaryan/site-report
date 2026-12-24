@@ -420,7 +420,7 @@ function renderOpts(){
 function draw(){
   if(!ready)return;
   ctx.clearRect(0,0,cv.width,cv.height);
-  ctx.drawImage(tpl,0,0);
+  ctx.drawImage(tpl,0,0);ctx.fillStyle='#fcfcfc';ctx.fillRect(0,0,18,1808);ctx.fillRect(1242,0,18,1808);ctx.fillRect(0,1662,1260,68);ctx.fillRect(60,1466,984,55);
   if(!S.showNone){
     var bg='#fcfcfc';
     try{var px=ctx.getImageData(300,1420,1,1).data;bg='rgb('+px[0]+','+px[1]+','+px[2]+')'}catch(e){}
